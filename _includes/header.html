@@ -1,0 +1,20 @@
+{% comment %} SECCIÓN: Cabecera y menú {% endcomment %}
+<header class="header" id="inicio">
+  <div class="header__inner">
+    <button class="icon-btn header__menu" aria-label="Abrir menú" aria-expanded="false" data-menu-toggle>
+      <svg viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18" stroke="currentColor" stroke-width="2"/></svg>
+    </button>
+    <a href="#inicio" class="header__logo" aria-label="ICARO inicio">{% include logo.html %}</a>
+    <nav class="nav" data-menu>
+      <a href="#tienda" data-filtro-link="todos">Hombre</a>
+      <a href="#mujer">Mujer</a>
+      <a href="#colecciones">Colecciones</a>
+      <a href="#tienda" data-filtro-link="navidad">Temporada</a>
+      <a href="#nosotros">Nosotros</a>
+    </nav>
+    <button class="icon-btn header__cart" aria-label="Abrir carrito" data-cart-open>
+      <svg viewBox="0 0 24 24"><path d="M6 7h12l-1 13H7L6 7Zm3 0a3 3 0 0 1 6 0" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>
+      <span class="cart-count" data-cart-count>0</span>
+    </button>
+  </div>
+</header>

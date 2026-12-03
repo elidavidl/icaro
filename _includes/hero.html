@@ -1,0 +1,23 @@
+{% comment %} SECCIÓN: Portada (hero) — textos, imagen y video se cambian en _config.yml (hero) {% endcomment %}
+{% assign h = site.hero %}
+<section class="hero">
+  <div class="hero__media">
+    {% if h.video != "" and h.video %}
+      <video autoplay muted loop playsinline preload="metadata" poster="{{ h.imagen | relative_url }}">
+        <source src="{{ h.video | relative_url }}" type="video/mp4">
+      </video>
+    {% else %}
+      <img src="{{ h.imagen | relative_url }}" alt="Modelo con polo oversize ICARO" onerror="icaroPh(this)" fetchpriority="high">
+    {% endif %}
+  </div>
+  <div class="hero__content">
+    <p class="eyebrow">{{ h.etiqueta }}</p>
+    <h1 class="display">{{ h.titulo }}</h1>
+    <p class="hero__sub">{{ h.subtitulo }}</p>
+    <div class="btn-row">
+      <a class="btn btn--red" href="{{ h.boton_1.enlace }}">{{ h.boton_1.texto }}</a>
+      <a class="btn btn--ghost" href="{{ h.boton_2.enlace }}">{{ h.boton_2.texto }}</a>
+    </div>
+  </div>
+  <a href="#categorias" class="hero__scroll" aria-label="Bajar">↓</a>
+</section>

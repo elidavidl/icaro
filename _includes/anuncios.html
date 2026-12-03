@@ -1,0 +1,8 @@
+{% comment %} SECCIÓN: Barra de anuncios — los textos se editan en _config.yml (anuncios) {% endcomment %}
+<div class="ticker" role="region" aria-label="Anuncios">
+  <div class="ticker__track">
+    {% for i in (1..2) %}
+      {% for a in site.anuncios %}<span>{{ a }}</span><span class="ticker__dot" aria-hidden="true">✦</span>{% endfor %}
+    {% endfor %}
+  </div>
+</div>

@@ -1,0 +1,36 @@
+# =========================================================
+#  COLECCIONES — aparecen en el carrusel y como filtros de la tienda.
+#  El "id" se usa en productos.yml (campo coleccion).
+#  dorado: true → se muestra con el acento dorado (línea de fe)
+# =========================================================
+
+- id: sombras
+  nombre: "Sombras"
+  etiqueta: "Dark anime"
+  descripcion: "Guerreros oscuros en tinta roja y hueso."
+  imagen: /assets/img/colecciones/sombras.jpg
+
+- id: fe
+  nombre: "Fe"
+  etiqueta: "Colección especial"
+  descripcion: "Diseños con propósito y detalles en dorado."
+  imagen: /assets/img/colecciones/fe.jpg
+  dorado: true
+
+- id: bestias
+  nombre: "Bestias"
+  etiqueta: "Criaturas"
+  descripcion: "Lobos, dragones y mitología en alto contraste."
+  imagen: /assets/img/colecciones/bestias.jpg
+
+- id: navidad
+  nombre: "Navidad"
+  etiqueta: "Temporada"
+  descripcion: "El drop de diciembre. Cuando se acaba, no vuelve."
+  imagen: /assets/img/colecciones/navidad.jpg
+
+- id: mujer
+  nombre: "Mujer"
+  etiqueta: "Línea femenina"
+  descripcion: "Crop tees y cortes oversize con actitud."
+  imagen: /assets/img/colecciones/mujer.jpg

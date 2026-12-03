@@ -1,0 +1,19 @@
+{% comment %} SECCIÓN: Guía de tallas — las medidas se cambian en _data/tallas.yml {% endcomment %}
+<section class="section" id="tallas">
+  <div class="wrap wrap--narrow">
+    <h2 class="h2">guía de tallas</h2>
+    <div class="tabs" data-tabs>
+      <button class="chip is-active" data-tab="hombre">Hombre</button>
+      <button class="chip" data-tab="mujer">Mujer</button>
+    </div>
+    {% for grupo in site.data.tallas %}
+    <table class="table" data-panel="{{ grupo[0] }}"{% unless forloop.first %} hidden{% endunless %}>
+      <thead><tr><th>Talla</th><th>Pecho (cm)</th><th>Largo (cm)</th></tr></thead>
+      <tbody>
+        {% for f in grupo[1] %}<tr><td>{{ f.talla }}</td><td>{{ f.pecho }}</td><td>{{ f.largo }}</td></tr>{% endfor %}
+      </tbody>
+    </table>
+    {% endfor %}
+    <p class="muted small">Medidas del polo extendido sobre una mesa. Corte oversize: pide tu talla habitual.</p>
+  </div>
+</section>

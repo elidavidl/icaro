@@ -1,0 +1,10 @@
+# Guía de tallas en centímetros. Mide un polo tuyo y reemplaza los valores.
+hombre:
+  - { talla: S,  pecho: 56, largo: 72 }
+  - { talla: M,  pecho: 59, largo: 74 }
+  - { talla: L,  pecho: 62, largo: 77 }
+  - { talla: XL, pecho: 65, largo: 80 }
+mujer:
+  - { talla: S, pecho: 52, largo: 64 }
+  - { talla: M, pecho: 55, largo: 67 }
+  - { talla: L, pecho: 58, largo: 70 }

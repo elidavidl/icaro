@@ -1,0 +1,24 @@
+{% comment %} SECCIÓN: Compra por categoría — cambia textos, imágenes y enlaces aquí mismo {% endcomment %}
+<section class="section" id="categorias">
+  <div class="wrap">
+    <h2 class="h2">compra por categoría</h2>
+    <div class="cats">
+      <a class="cat" href="#tienda" data-filtro-link="todos">
+        <img src="{{ '/assets/img/categorias/hombre.jpg' | relative_url }}" alt="Categoría hombre" loading="lazy" onerror="icaroPh(this)">
+        <span>Hombre</span>
+      </a>
+      <a class="cat" href="#mujer">
+        <img src="{{ '/assets/img/categorias/mujer.jpg' | relative_url }}" alt="Categoría mujer" loading="lazy" onerror="icaroPh(this)">
+        <span>Mujer</span>
+      </a>
+      <a class="cat cat--gold" href="#tienda" data-filtro-link="fe">
+        <img src="{{ '/assets/img/categorias/fe.jpg' | relative_url }}" alt="Categoría fe" loading="lazy" onerror="icaroPh(this)">
+        <span>Fe</span>
+      </a>
+      <a class="cat" href="#tienda" data-filtro-link="navidad">
+        <img src="{{ '/assets/img/categorias/temporada.jpg' | relative_url }}" alt="Categoría temporada" loading="lazy" onerror="icaroPh(this)">
+        <span>Temporada</span>
+      </a>
+    </div>
+  </div>
+</section>

@@ -1,0 +1,57 @@
+# =========================================================
+#  ICARO — configuración general del sitio
+#  Cambia aquí los datos de la tienda. Después de guardar,
+#  GitHub Pages tarda 1–2 minutos en actualizar la web.
+# =========================================================
+
+title: ICARO
+description: Streetwear oversize con diseños propios. Hecho en Lima.
+
+# Si el repositorio se llama "icaro" (web en usuario.github.io/icaro), deja "/icaro".
+# Si usas un dominio propio o el repositorio se llama usuario.github.io, déjalo vacío: ""
+baseurl: "/icaro"
+url: ""
+
+# --- Tienda ---
+whatsapp: "51900000000"        # Tu número con código de país, sin + ni espacios
+moneda: "S/"
+instagram: "https://instagram.com/"
+tiktok: "https://tiktok.com/"
+facebook: "https://facebook.com/"
+
+# --- Barra de anuncios (se desplaza en bucle) ---
+anuncios:
+  - "Drop navideño disponible"
+  - "Pago contraentrega en Lima"
+  - "Paga con Yape o Plin"
+  - "Edición limitada · sin reposición"
+
+# --- Drop / contador ---
+drop:
+  activo: true
+  titulo: "El drop navideño termina en"
+  nota: "Unidades limitadas"
+  fin: "2026-12-24T23:59:00-05:00"   # Fecha y hora de cierre (hora de Lima)
+
+# --- Hero (portada) ---
+# Si pones un video, se muestra el video; si lo dejas vacío, se usa la imagen.
+hero:
+  video: ""                          # ej: /assets/video/hero.mp4  (máx. ~8 MB, sin audio)
+  imagen: "/assets/img/hero.jpg"     # también sirve de portada mientras carga el video
+  etiqueta: "drop navideño · edición limitada"
+  titulo: "nacidos para elevarse."
+  subtitulo: "Streetwear oversize con diseños propios. Hecho en Lima."
+  boton_1: { texto: "Comprar hombre", enlace: "#tienda" }
+  boton_2: { texto: "Comprar mujer", enlace: "#mujer" }
+
+# --- Newsletter ---
+# Crea un formulario gratis en formspree.io y pega aquí su enlace (https://formspree.io/f/xxxx).
+# Si lo dejas vacío, el botón lleva a WhatsApp.
+formspree: ""
+
+# --- Reseñas ---
+# Déjalo en false hasta tener reseñas reales en _data/resenas.yml
+mostrar_resenas: false
+
+exclude:
+  - README.md

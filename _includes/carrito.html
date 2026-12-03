@@ -1,0 +1,25 @@
+{% comment %} Carrito lateral — el pedido se envía por WhatsApp. No necesita edición. {% endcomment %}
+<div class="drawer" data-drawer hidden>
+  <div class="drawer__overlay" data-cart-close></div>
+  <aside class="drawer__panel" role="dialog" aria-modal="true" aria-labelledby="cart-title">
+    <div class="drawer__head">
+      <h2 id="cart-title" class="h3">tu carrito</h2>
+      <button class="icon-btn" data-cart-close aria-label="Cerrar carrito">✕</button>
+    </div>
+    <ul class="drawer__items" data-cart-items></ul>
+    <p class="empty" data-cart-empty>Tu carrito está vacío.</p>
+    <form class="drawer__form" data-checkout>
+      <div class="drawer__total"><span>Total</span><b data-cart-total>{{ site.moneda }} 0.00</b></div>
+      <input name="nombre" placeholder="Tu nombre" required autocomplete="name">
+      <input name="distrito" placeholder="Distrito de entrega" required>
+      <select name="pago" aria-label="Forma de pago">
+        <option>Efectivo contraentrega</option>
+        <option>Yape contraentrega</option>
+        <option>Plin contraentrega</option>
+      </select>
+      <button class="btn btn--wa btn--block" type="submit">Pedir por WhatsApp</button>
+      <p class="muted small">Te escribimos para confirmar tu pedido y coordinar la entrega.</p>
+    </form>
+  </aside>
+</div>
+<div class="toast" data-toast role="status" aria-live="polite"></div>

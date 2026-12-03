@@ -1,0 +1,31 @@
+{% comment %}
+  SECCIÓN: Comunidad
+  · Muestra reseñas REALES de _data/resenas.yml solo si mostrar_resenas: true en _config.yml
+  · Mientras tanto, invita a etiquetar en redes.
+{% endcomment %}
+<section class="section" id="comunidad">
+  <div class="wrap">
+    {% if site.mostrar_resenas and site.data.resenas.size > 0 %}
+      <h2 class="h2">lo que dicen</h2>
+      <div class="reviews">
+        {% for r in site.data.resenas %}
+        <figure class="review">
+          {% if r.foto %}<img src="{{ r.foto | relative_url }}" alt="Foto de {{ r.nombre }}" loading="lazy" onerror="icaroPh(this)">{% endif %}
+          <p class="stars">{% for i in (1..r.estrellas) %}★{% endfor %}</p>
+          <blockquote>“{{ r.texto }}”</blockquote>
+          <figcaption>{{ r.nombre }} — {{ r.distrito }}</figcaption>
+        </figure>
+        {% endfor %}
+      </div>
+    {% else %}
+      <div class="community">
+        <h2 class="display display--md">úsalo y etiquétanos.</h2>
+        <p>Sube tu foto con tu polo ICARO y etiquétanos. Las mejores aparecerán aquí.</p>
+        <div class="btn-row">
+          <a class="btn btn--ghost" href="{{ site.instagram }}" target="_blank" rel="noopener">Instagram</a>
+          <a class="btn btn--ghost" href="{{ site.tiktok }}" target="_blank" rel="noopener">TikTok</a>
+        </div>
+      </div>
+    {% endif %}
+  </div>
+</section>

@@ -1,0 +1,67 @@
+# =========================================================
+#  PRODUCTOS — para agregar un polo, copia un bloque y cámbialo.
+#  coleccion: debe coincidir con un "id" de colecciones.yml
+#  etiqueta: Nuevo | Más vendido | Últimas unidades | Agotado (o vacío)
+#  precio_antes: opcional, para mostrar precio tachado
+#  Imágenes: súbelas a assets/img/productos/
+# =========================================================
+
+- id: lobo-carmesi
+  nombre: "Polo Oversize Lobo Carmesí"
+  coleccion: bestias
+  precio: "59.90"
+  precio_antes:
+  tallas: [S, M, L, XL]
+  etiqueta: "Más vendido"
+  frente: /assets/img/productos/lobo-carmesi-frente.jpg
+  espalda: /assets/img/productos/lobo-carmesi-espalda.jpg
+
+- id: oni-rojo
+  nombre: "Polo Oversize Oni Rojo"
+  coleccion: sombras
+  precio: "59.90"
+  precio_antes:
+  tallas: [S, M, L, XL]
+  etiqueta: "Nuevo"
+  frente: /assets/img/productos/oni-rojo-frente.jpg
+  espalda: /assets/img/productos/oni-rojo-espalda.jpg
+
+- id: corona-espinas
+  nombre: "Polo Oversize Corona de Espinas"
+  coleccion: fe
+  precio: "59.90"
+  precio_antes:
+  tallas: [S, M, L, XL]
+  etiqueta: "Más vendido"
+  frente: /assets/img/productos/corona-espinas-frente.jpg
+  espalda: /assets/img/productos/corona-espinas-espalda.jpg
+
+- id: angel-invierno
+  nombre: "Polo Drop Ángel de Invierno"
+  coleccion: navidad
+  precio: "54.90"
+  precio_antes: "69.90"
+  tallas: [S, M, L, XL]
+  etiqueta: "Últimas unidades"
+  frente: /assets/img/productos/angel-invierno-frente.jpg
+  espalda: /assets/img/productos/angel-invierno-espalda.jpg
+
+- id: crop-alas
+  nombre: "Crop Tee Alas"
+  coleccion: mujer
+  precio: "49.90"
+  precio_antes:
+  tallas: [S, M, L]
+  etiqueta: "Nuevo"
+  frente: /assets/img/productos/crop-alas-frente.jpg
+  espalda: /assets/img/productos/crop-alas-espalda.jpg
+
+- id: salmo-23
+  nombre: "Polo Oversize Salmo 23"
+  coleccion: fe
+  precio: "59.90"
+  precio_antes:
+  tallas: [S, M, L, XL]
+  etiqueta: ""
+  frente: /assets/img/productos/salmo-23-frente.jpg
+  espalda: /assets/img/productos/salmo-23-espalda.jpg

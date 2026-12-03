@@ -1,0 +1,22 @@
+{% comment %} SECCIÓN: Carrusel de colecciones — los datos vienen de _data/colecciones.yml {% endcomment %}
+<section class="section section--alt" id="colecciones">
+  <div class="wrap">
+    <div class="section__head">
+      <h2 class="h2">colecciones</h2>
+      <p class="muted">Desliza →</p>
+    </div>
+  </div>
+  <div class="rail">
+    {% for c in site.data.colecciones %}
+    <a class="coll{% if c.dorado %} coll--gold{% endif %}" href="#tienda" data-filtro-link="{{ c.id }}">
+      <img src="{{ c.imagen | relative_url }}" alt="Colección {{ c.nombre }}" loading="lazy" onerror="icaroPh(this)">
+      <div class="coll__info">
+        <p class="eyebrow">{{ c.etiqueta }}</p>
+        <h3>{{ c.nombre }}</h3>
+        <p>{{ c.descripcion }}</p>
+        <span class="link">Explorar →</span>
+      </div>
+    </a>
+    {% endfor %}
+  </div>
+</section>

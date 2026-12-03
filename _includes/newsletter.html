@@ -1,0 +1,16 @@
+{% comment %} SECCIÓN: Newsletter — conecta Formspree en _config.yml (formspree) {% endcomment %}
+<section class="news">
+  <div class="wrap wrap--narrow">
+    <h2 class="display display--md">únete a la tribu.</h2>
+    <p>Entérate primero de cada drop. Los drops ICARO no se reponen.</p>
+    {% if site.formspree != "" and site.formspree %}
+    <form class="news__form" action="{{ site.formspree }}" method="POST">
+      <label class="sr-only" for="news-email">Correo electrónico</label>
+      <input id="news-email" type="email" name="email" placeholder="tu@correo.com" required>
+      <button class="btn btn--red" type="submit">Avísame</button>
+    </form>
+    {% else %}
+    <a class="btn btn--red" href="https://wa.me/{{ site.whatsapp }}?text=Hola%20ICARO%2C%20quiero%20que%20me%20avisen%20de%20los%20pr%C3%B3ximos%20drops" target="_blank" rel="noopener">Avísame por WhatsApp</a>
+    {% endif %}
+  </div>
+</section>

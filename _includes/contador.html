@@ -1,0 +1,17 @@
+{% comment %} SECCIÓN: Contador del drop — fecha y textos en _config.yml (drop). Se oculta solo cuando termina. {% endcomment %}
+{% if site.drop.activo %}
+<section class="drop" data-countdown="{{ site.drop.fin }}">
+  <div class="drop__inner">
+    <div>
+      <p class="drop__title">{{ site.drop.titulo }}</p>
+      <p class="drop__note">{{ site.drop.nota }}</p>
+    </div>
+    <div class="drop__timer" aria-live="polite">
+      <div><b data-d>00</b><small>días</small></div>
+      <div><b data-h>00</b><small>horas</small></div>
+      <div><b data-m>00</b><small>min</small></div>
+      <div><b data-s>00</b><small>seg</small></div>
+    </div>
+  </div>
+</section>
+{% endif %}

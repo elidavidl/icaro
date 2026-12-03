@@ -1,0 +1,41 @@
+{% comment %} SECCIÓN: Tienda — los productos vienen de _data/productos.yml (no edites aquí para agregar polos) {% endcomment %}
+<section class="section" id="tienda">
+  <div class="wrap">
+    <div class="section__head">
+      <h2 class="h2">la tienda</h2>
+      <p class="muted">Toca la foto para ver la espalda</p>
+    </div>
+    <div class="chips" role="tablist" aria-label="Filtrar por colección">
+      <button class="chip is-active" data-filtro="todos">Todos</button>
+      {% for c in site.data.colecciones %}
+      <button class="chip{% if c.dorado %} chip--gold{% endif %}" data-filtro="{{ c.id }}">{{ c.nombre }}</button>
+      {% endfor %}
+    </div>
+    <div class="grid">
+      {% for p in site.data.productos %}
+      {% assign agotado = false %}{% if p.etiqueta == "Agotado" %}{% assign agotado = true %}{% endif %}
+      <article class="card" data-coleccion="{{ p.coleccion }}" data-id="{{ p.id }}" data-nombre="{{ p.nombre }}" data-precio="{{ p.precio }}" data-img="{{ p.frente | relative_url }}">
+        <div class="card__media" data-flip tabindex="0" aria-label="Ver espalda de {{ p.nombre }}">
+          <img class="card__front" src="{{ p.frente | relative_url }}" alt="{{ p.nombre }} — frente" loading="lazy" onerror="icaroPh(this)">
+          <img class="card__back" src="{{ p.espalda | relative_url }}" alt="{{ p.nombre }} — espalda" loading="lazy" onerror="icaroPh(this)">
+          {% if p.etiqueta != "" and p.etiqueta %}<span class="badge{% if agotado %} badge--off{% endif %}">{{ p.etiqueta }}</span>{% endif %}
+        </div>
+        <div class="card__body">
+          <h3 class="card__name">{{ p.nombre }}</h3>
+          <p class="price">
+            {{ site.moneda }} {{ p.precio }}
+            {% if p.precio_antes %}<s>{{ site.moneda }} {{ p.precio_antes }}</s>{% endif %}
+          </p>
+          <div class="sizes" role="radiogroup" aria-label="Talla">
+            {% for t in p.tallas %}<button class="size" role="radio" aria-checked="false" data-talla="{{ t }}"{% if agotado %} disabled{% endif %}>{{ t }}</button>{% endfor %}
+          </div>
+          <button class="btn btn--red btn--block" data-add{% if agotado %} disabled{% endif %}>
+            {% if agotado %}Agotado{% else %}Agregar al carrito{% endif %}
+          </button>
+        </div>
+      </article>
+      {% endfor %}
+    </div>
+    <p class="empty" data-empty hidden>Pronto habrá productos en esta colección.</p>
+  </div>
+</section>

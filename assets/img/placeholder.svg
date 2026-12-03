@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" preserveAspectRatio="xMidYMid slice">
+  <rect width="400" height="500" fill="#1c1c1c"/>
+  <rect x="12" y="12" width="376" height="476" fill="none" stroke="#3a3a3a" stroke-dasharray="8 8"/>
+  <path d="M150 230 C175 210 205 192 250 178 C238 192 224 200 210 205 C224 204 236 202 246 198 C232 212 218 216 204 217 C214 218 226 217 236 214 C220 226 196 230 150 230Z" fill="#c1121f" opacity=".7"/>
+  <text x="200" y="285" text-anchor="middle" font-family="Arial Narrow, Arial, sans-serif" font-size="22" letter-spacing="4" fill="#9a958d">TU FOTO AQUÍ</text>
+</svg>

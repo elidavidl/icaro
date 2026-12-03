@@ -1,0 +1,28 @@
+{% comment %} SECCIÓN: Pie de página {% endcomment %}
+<footer class="footer">
+  <div class="wrap footer__grid">
+    <div>
+      {% include logo.html %}
+      <p class="muted">{{ site.description }}</p>
+    </div>
+    <nav>
+      <h4>Tienda</h4>
+      <a href="#tienda" data-filtro-link="todos">Hombre</a>
+      <a href="#mujer">Mujer</a>
+      <a href="#colecciones">Colecciones</a>
+    </nav>
+    <nav>
+      <h4>Ayuda</h4>
+      <a href="#tallas">Guía de tallas</a>
+      <a href="#faq">Preguntas frecuentes</a>
+      <a href="https://wa.me/{{ site.whatsapp }}" target="_blank" rel="noopener">WhatsApp</a>
+    </nav>
+    <nav>
+      <h4>Síguenos</h4>
+      <a href="{{ site.instagram }}" target="_blank" rel="noopener">Instagram</a>
+      <a href="{{ site.tiktok }}" target="_blank" rel="noopener">TikTok</a>
+      <a href="{{ site.facebook }}" target="_blank" rel="noopener">Facebook</a>
+    </nav>
+  </div>
+  <p class="footer__legal">© {{ 'now' | date: '%Y' }} ICARO · Lima, Perú</p>
+</footer>

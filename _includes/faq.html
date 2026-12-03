@@ -1,0 +1,12 @@
+{% comment %} SECCIÓN: Preguntas frecuentes — se editan en _data/faq.yml {% endcomment %}
+<section class="section section--alt" id="faq">
+  <div class="wrap wrap--narrow">
+    <h2 class="h2">preguntas frecuentes</h2>
+    {% for f in site.data.faq %}
+    <details class="faq">
+      <summary>{{ f.pregunta }}</summary>
+      <p>{{ f.respuesta }}</p>
+    </details>
+    {% endfor %}
+  </div>
+</section>

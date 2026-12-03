@@ -1,0 +1,11 @@
+# Reseñas REALES de clientes. Cuando tengas al menos 3, pon
+# mostrar_resenas: true en _config.yml.
+# Ejemplo de formato (quita el # para usarlo):
+#
+# - nombre: "Nombre del cliente"
+#   distrito: "Distrito"
+#   texto: "Lo que te escribió el cliente."
+#   foto: /assets/img/resenas/cliente1.jpg
+#   estrellas: 5
+
+[]

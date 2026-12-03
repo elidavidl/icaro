@@ -1,0 +1,32 @@
+---
+layout: default
+---
+{% comment %}
+  =========================================================
+  PÁGINA PRINCIPAL — aquí solo se ordenan las secciones.
+  · Para MOVER una sección: cambia el orden de las líneas.
+  · Para OCULTAR una sección: borra su línea o ponla dentro de un comment.
+  · Para EDITAR una sección: abre su archivo en la carpeta _includes/
+  =========================================================
+{% endcomment %}
+
+{% include anuncios.html %}
+{% include header.html %}
+
+<main>
+  {% include hero.html %}
+  {% include contador.html %}
+  {% include categorias.html %}
+  {% include colecciones.html %}
+  {% include tienda.html %}
+  {% include mujer.html %}
+  {% include fe.html %}
+  {% include beneficios.html %}
+  {% include tallas.html %}
+  {% include manifiesto.html %}
+  {% include comunidad.html %}
+  {% include faq.html %}
+  {% include newsletter.html %}
+</main>
+
+{% include footer.html %}
