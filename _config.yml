@@ -38,7 +38,7 @@ drop:
 hero:
   video: "/assets/video/hero.mp4"              # computadora (horizontal 16:9). Vacío "" = usa la imagen
   video_movil: ""                             # celular (vertical 9:16). Vacío = usa el de computadora
-  imagen: "/assets/img/hero.jpg"               # portada mientras carga el video (computadora)
+  imagen: "/assets/img/hero.webp"               # portada mientras carga el video (computadora)
   imagen_movil: ""                            # portada del celular. Vacío = usa la de computadora
   etiqueta: "drop navideño · edición limitada"
   titulo: "nacidos para elevarse."
