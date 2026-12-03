@@ -3,9 +3,10 @@
 <section class="hero">
   <div class="hero__media">
     {% if h.video != "" and h.video %}
-      <video autoplay muted loop playsinline preload="metadata" poster="{{ h.imagen | relative_url }}">
-        <source src="{{ h.video | relative_url }}" type="video/mp4">
-      </video>
+      {% assign vm = h.video_movil | default: h.video %}{% assign im = h.imagen_movil | default: h.imagen %}
+      <video class="hero__video" autoplay muted loop playsinline preload="auto"
+        data-src="{{ h.video | relative_url }}" data-src-movil="{{ vm | relative_url }}"
+        data-poster="{{ h.imagen | relative_url }}" data-poster-movil="{{ im | relative_url }}"></video>
     {% else %}
       <img src="{{ h.imagen | relative_url }}" alt="Modelo con polo oversize ICARO" onerror="icaroPh(this)" fetchpriority="high">
     {% endif %}

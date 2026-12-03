@@ -21,6 +21,15 @@
     });
   }
 
+  /* ---------- video de portada: horizontal en computadora, vertical en celular ---------- */
+  var hv = $(".hero__video");
+  if (hv) {
+    var movil = window.matchMedia("(max-width: 767px)").matches;
+    hv.poster = hv.getAttribute(movil ? "data-poster-movil" : "data-poster");
+    hv.src = hv.getAttribute(movil ? "data-src-movil" : "data-src");
+    var p = hv.play && hv.play(); if (p && p.catch) p.catch(function () {});
+  }
+
   /* ---------- contador del drop ---------- */
   var cd = $("[data-countdown]");
   if (cd) {
